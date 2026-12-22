@@ -294,7 +294,7 @@ nav .wrap{position:relative}
     <div class="frame" id="vframe">
       <button id="vplay" aria-label="Play the Mocha Roots Connect prototype video"><img src="connect-video.jpg" alt="Mocha Roots Connect delivery tracking screen"><span class="play"></span></button>
     </div>
-    <div class="cap"><span>Mocha Roots Connect prototype demo. Screens and figures are illustrative.</span><a href="https://www.youtube.com/watch?v=zpQYbrmbnyU">Watch on YouTube</a></div>
+    <div class="cap"><span>Mocha Roots Connect prototype demo. Screens and figures are illustrative.</span><a href="https://www.youtube.com/watch?v=uNDgO6K5BOM">Watch on YouTube</a></div>
   </div>
 </section>
 
@@ -360,7 +360,7 @@ addEventListener('resize',frame);frame();
 const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}},{threshold:.15,rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*0.08+'s';io.observe(el)});
 const vp=document.getElementById('vplay');
-vp.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/zpQYbrmbnyU?autoplay=1&rel=0';f.title='Mocha Roots Connect prototype demo';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;document.getElementById('vframe').replaceChildren(f)});
+vp.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/uNDgO6K5BOM?autoplay=1&rel=0';f.title='Mocha Roots Connect prototype demo';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;document.getElementById('vframe').replaceChildren(f)});
 }
 </script>
 </body>
